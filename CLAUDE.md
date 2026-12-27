@@ -16,12 +16,13 @@ No linter is configured.
 
 Single-page personal portfolio: Vite, React 18, plain JavaScript (`.jsx`), Tailwind v4 and shadcn/ui. It is served from GitHub Pages under a subpath (`base` in `vite.config.js`), so asset URLs must respect `import.meta.env.BASE_URL`.
 
-- All page content (skills, projects, links) is hardcoded in `src/App.jsx`, including very large base64 `data:` image URIs. Read or search that file selectively.
-- `InfoCard`, `ImgCard` and `Project` in `src/` are presentational wrappers. The existing design is styled by `src/App.css` plus inline `style` props; Tailwind and shadcn (`src/components/ui/`) are set up for the revamp but the page does not use them yet.
-- `src/index.css` deliberately imports Tailwind without its preflight reset so the old design is unchanged. shadcn components expect preflight; restore it when redesigning (see the comment there).
+- The whole page is `src/App.jsx`: content lives in the constants at the top (`WORDS`, `SKILL_GROUPS`, `PROJECTS`, `LINKS`); the about paragraph is inline in the JSX. Local images are in `src/assets/`; three project images are hotlinked.
+- Styling is Tailwind utilities plus shadcn components (`src/components/ui/`). The site is dark only (`class="dark"` in `index.html`); theme colors are in `src/index.css`.
+- The hero background is React Bits `Aurora` (`src/components/Aurora.jsx`, plain WebGL2).
+- React is 18, so forwarding a ref to a component needs `forwardRef`.
 - `components.json` includes the `@react-bits` registry. React Bits components come in variants; use the `-JS-TW` ones here.
 - `@` resolves to `src/`.
-- Navigation has no router: `App.jsx` holds a ref per section and scrolls to it.
+- Navigation has no router: `App.jsx` holds a ref per section and scrolls to it. The floating tab bar is `src/components/LiquidNav.jsx`.
 
 `main` holds source; `gh-pages` holds only build output and should not be edited by hand.
 
