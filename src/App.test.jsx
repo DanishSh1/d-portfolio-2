@@ -7,6 +7,6 @@ test('renders the navigation and profile photo', () => {
   expect(screen.getByRole('button', { name: 'Background' })).toBeInTheDocument();
   expect(screen.getByAltText('Danish Profile')).toHaveAttribute(
     'src',
-    expect.stringContaining('media.licdn.com'),
+    expect.stringContaining('profile'),
   );
 });

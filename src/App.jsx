@@ -10,8 +10,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from '@/components/ui/collapsible';
 import kickstarter from './assets/kickstarter.png';
 import primco from './assets/primco.jpg';
-
-const PHOTO = 'https://media.licdn.com/dms/image/v2/D4D03AQGSH6vp_lcXcQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1697675879315?e=1799884800&v=beta&t=VvYZiIPgqpPnBewvRciebrTFn18tLlxY7BzvyRN7nMk';
+import profile from './assets/profile.jpg';
 
 const WORDS = [
   "Welcome to my portfolio!",
@@ -200,7 +199,7 @@ function App() {
             {/* Clear glass ring: it takes its colour from whatever the aurora shines behind it. */}
             <div className="liquid-glass rounded-full p-[9px]">
               <img
-                src={PHOTO}
+                src={profile}
                 alt="Danish Profile"
                 width="192"
                 height="192"
@@ -218,18 +217,18 @@ function App() {
         <Section ref={background} id="background-title" title="Background">
           <Card>
             <CardContent className="space-y-6">
-              <p className="text-center leading-7 text-muted-foreground [&_b]:font-medium [&_b]:text-foreground">
-              I'm a <b>Business Analyst (student) at Canadian Natural Resources Ltd (CNRL)</b> and a Computer Science
-              graduate of the University of Calgary (November 2026). At CNRL I gather and document business requirements,
-              <b> roll out ServiceNow catalog items</b> with Information Systems teams and third-party vendors, and
-              <b> build Power BI reporting</b> for business functions including oil sands. Before that, I built ETL pipelines
-              at the AI Research School, led data science workshops at the University of Calgary, and interned in data
-              science at Primco, where I was commended for attention to detail and for communicating with non-technical
-              stakeholders.
+              <p className="text-center leading-7 text-muted-foreground">
+                I'm a student Business Analyst at Canadian Natural Resources Ltd (CNRL), and I finished my Computer
+                Science degree at the University of Calgary in November 2026. At CNRL, I gather and document business
+                requirements and roll out ServiceNow catalog items with Information Systems teams and third-party
+                vendors. I also build Power BI reports for business functions, including oil sands. Earlier, I built ETL
+                pipelines at the AI Research School and led data science workshops at the University of Calgary. As a
+                data science intern at Primco, I was commended for my attention to detail and for how I communicated
+                with non-technical stakeholders.
               </p>
               <p className="text-center leading-7 text-muted-foreground">
-              I'm open to opportunities in business systems analysis, business analytics, data analytics
-              and data science, so please reach out through the links at the top of this page.
+                I'm open to opportunities in business systems analysis, business analytics, data analytics and data
+                science. You can reach me through the links at the top of this page.
               </p>
             </CardContent>
           </Card>

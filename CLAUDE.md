@@ -28,4 +28,4 @@ Single-page personal portfolio: Vite, React 18, plain JavaScript (`.jsx`), Tailw
 
 ## Owner preferences
 
-The profile photo must use the LinkedIn image URL already in `src/App.jsx`. That URL is signed and expires on 2027-01-14 (the `e=` parameter).
+The profile photo is the local copy `src/assets/profile.jpg`, saved from the owner's LinkedIn picture. Do not point it back at a LinkedIn URL; those are signed and expire.
