@@ -217,18 +217,21 @@ function App() {
         <Section ref={background} id="background-title" title="Background">
           <Card>
             <CardContent className="space-y-6">
-              <p className="text-center leading-7 text-muted-foreground">
-                I'm a student Business Analyst at Canadian Natural Resources Ltd (CNRL), and I finished my Computer
-                Science degree at the University of Calgary in November 2026. At CNRL, I gather and document business
-                requirements and roll out ServiceNow catalog items with Information Systems teams and third-party
-                vendors. I also build Power BI reports for business functions, including oil sands. Earlier, I built ETL
-                pipelines at the AI Research School and led data science workshops at the University of Calgary. As a
-                data science intern at Primco, I was commended for my attention to detail and for how I communicated
-                with non-technical stakeholders.
+              <p className="text-center leading-7 text-muted-foreground [&_b]:font-medium [&_b]:text-foreground">
+                I'm a <b>Student, Business Analyst at Canadian Natural Resources Ltd (CNRL)</b>, and I finished my{' '}
+                <b>Computer Science degree at the University of Calgary</b> (November 2026). At CNRL, I gather and
+                document <b>business requirements and roll out ServiceNow catalog items with Information Systems
+                teams and third-party vendors</b>. I also build{' '}
+                <b>Power BI reports for business functions, including oil sands</b>. Earlier, I built{' '}
+                <b>ETL pipelines</b> at the <b>AI Research School</b> and led data science workshops at the
+                University of Calgary. As a <b>data science intern at Primco</b>, I built{' '}
+                <b>Power BI and Tableau dashboards that led to 5+ functional changes by senior IT and sales
+                teams</b>, and managed database records for 100+ client engagements. I was also commended for my
+                attention to detail and for how I communicated with non-technical stakeholders.
               </p>
-              <p className="text-center leading-7 text-muted-foreground">
-                I'm open to opportunities in business systems analysis, business analytics, data analytics and data
-                science. You can reach me through the links at the top of this page.
+              <p className="text-center leading-7 text-muted-foreground [&_b]:font-medium [&_b]:text-foreground">
+                <b>I'm open to opportunities in business systems analysis, business analytics, data analytics and data
+                science.</b> You can reach me through the links at the top of this page.
               </p>
             </CardContent>
           </Card>
